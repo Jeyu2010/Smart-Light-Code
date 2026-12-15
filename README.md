@@ -16,7 +16,7 @@ The current prototype uses an ultrasonic distance sensor and an RGB LED to demon
 
 - Detects an object within 4 cm of the sensor.
 - Turns on the RGB LED at 75% PWM duty cycle, producing white light.
-- Disables detection for 10 seconds to prevent unintended switching.
+- Disables detection for 3 seconds to prevent unintended switching.
 - Turns off the light upon the next detection.
 - Requires the object to move away before another detection can trigger the switch.
 
